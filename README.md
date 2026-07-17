@@ -12,7 +12,7 @@ This template also comes with `CLAUDE.md` and `.cursor/rules` files for easy int
 > For questions and updates, feel free to reach out on [**X (Twitter)**](https://x.com/rfitzio).  
 > If you've built and published your personal site with this template, I'd love to see it! Send me a DM 🚀
 
-## Preview
+## Preview   
 
 To view a live preview of the site, [click here](https://ryanfitzgerald.github.io/devportfolio/).
 
